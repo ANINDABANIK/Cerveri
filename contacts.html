@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | TextilePro</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="icon" href="logo.png" type="image/png">
+    <style>
+        /* Fix for subject dropdown label */
+        .form-group select:focus + label,
+        .form-group select:valid + label {
+            top: -0.5rem !important;
+            left: 0.8rem !important;
+            font-size: 0.8rem !important;
+            background-color: var(--dark-color) !important;
+            padding: 0 0.5rem !important;
+            color: var(--secondary-color) !important;
+        }
+        .form-group select:not(:focus):not(:valid) + label {
+            top: 1rem !important;
+            left: 1rem !important;
+            color: var(--text-light) !important;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <img src="logo.png" alt="TextilePro Logo" class="logo">
+            <h1>Textile<span>Pro</span></h1>
+        </div>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contacts.html" class="active">Contact</a></li>
+                <li><a href="portal.html">Portal</a></li>
+            </ul>
+            <div class="hamburger">
+                <img src="assets/icons/menu.svg" alt="Menu" class="menu-icon">
+                <img src="assets/icons/close.svg" alt="Close" class="close-icon">
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content" data-aos="fade-up">
+                <h2>Contact Us</h2>
+                <p data-aos="fade-up" data-aos-delay="200">We're here to help with your textile needs</p>
+            </div>
+        </div>
+        <div class="page-header-overlay"></div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Our Offices</h3>
+                    
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Headquarters</h4>
+                            <address>
+                                123 Textile Avenue<br>
+                                Industrial Zone<br>
+                                City, Country 12345
+                            </address>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>
+                                <a href="tel:+1234567890">+1 234 567 890</a> (Office)<br>
+                                <a href="tel:+1987654321">+1 987 654 321</a> (Support)
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>
+                                <a href="mailto:info@textilepro.com">info@textilepro.com</a><br>
+                                <a href="mailto:support@textilepro.com">support@textilepro.com</a>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>
+                                Monday - Friday: 9:00 - 18:00<br>
+                                Saturday: 9:00 - 14:00<br>
+                                Sunday: Closed
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form" data-aos="fade-left">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone">
+                            <label for="phone">Phone Number (Optional)</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="subject" name="subject" required>
+                                <option value="" disabled selected></option>
+                                <option value="general">General Inquiry</option>
+                                <option value="sales">Sales Question</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                            </select>
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="container">
+            <div class="map-container" data-aos="zoom-in">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215373510234!2d-73.98784492423903!3d40.74844097138992!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1689876423589!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="departments-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h3>Department Contacts</h3>
+                <p>Connect with the right team</p>
+            </div>
+            <div class="departments-grid">
+                <div class="department-card" data-aos="fade-up">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h4>Sales</h4>
+                    <p><a href="mailto:sales@textilepro.com">sales@textilepro.com</a></p>
+                    <p><a href="tel:+1234567890">+1 234 567 890</a></p>
+                </div>
+                <div class="department-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-headset"></i>
+                    <h4>Customer Support</h4>
+                    <p><a href="mailto:support@textilepro.com">support@textilepro.com</a></p>
+                    <p><a href="tel:+1234567891">+1 234 567 891</a></p>
+                </div>
+                <div class="department-card" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fas fa-users"></i>
+                    <h4>Human Resources</h4>
+                    <p><a href="mailto:hr@textilepro.com">hr@textilepro.com</a></p>
+                    <p><a href="tel:+1234567892">+1 234 567 892</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo-container">
+                        <img src="logo.png" alt="TextilePro Logo" class="logo">
+                        <h1>Textile<span>Pro</span></h1>
+                    </div>
+                    <p>Leading textile manufacturer since 1995, delivering quality fabrics worldwide.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contacts.html">Contact</a></li>
+                        <li><a href="portal.html">Portal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Textile Avenue, Industrial Zone, City</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 890</li>
+                        <li><i class="fas fa-envelope"></i> info@textilepro.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 TextilePro. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will contact you shortly.');
+            this.reset();
+            
+            // Reset the subject label position
+            const subjectLabel = document.querySelector('label[for="subject"]');
+            subjectLabel.style.top = '1rem';
+            subjectLabel.style.left = '1rem';
+            subjectLabel.style.color = 'var(--text-light)';
+        });
+
+        // Manually handle subject dropdown state
+        const subjectSelect = document.getElementById('subject');
+        const subjectLabel = document.querySelector('label[for="subject"]');
+        
+        subjectSelect.addEventListener('change', function() {
+            if (this.value) {
+                subjectLabel.style.top = '-0.5rem';
+                subjectLabel.style.left = '0.8rem';
+                subjectLabel.style.fontSize = '0.8rem';
+                subjectLabel.style.backgroundColor = 'var(--dark-color)';
+                subjectLabel.style.padding = '0 0.5rem';
+                subjectLabel.style.color = 'var(--secondary-color)';
+            } else {
+                subjectLabel.style.top = '1rem';
+                subjectLabel.style.left = '1rem';
+                subjectLabel.style.color = 'var(--text-light)';
+            }
+        });
+    </script>
+</body>
+</html>
+            // Simulate verification process
+            setTimeout(() => {
+                if (certificateId === '12345') { // Example valid ID
+                    statusText.textContent = 'Certificate is valid';
+                    certificateDisplay.textContent = 'Certificate ID: 12345 - Valid until 2025-12-31';
+                } else {
+                    statusText.textContent = 'Certificate not found';
+                    certificateDisplay.textContent = '';
+                }
+                resultDiv.classList.remove('hidden');
+            }, 1000);
+        });
+    </script>
